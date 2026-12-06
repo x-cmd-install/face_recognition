@@ -46,7 +46,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 56,924 · **Forks**: 13,639 · **Open issues**: 1,380 · **Contributors**: 51
+- **Stars**: 56,927 · **Forks**: 13,638 · **Open issues**: 1,380 · **Contributors**: 51
 
 ## Totals (cumulative)
 
@@ -56,12 +56,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-06 | 0 | 0 | 1 | 0 | 1 | 0 |
-| 90d | 2026-09-06 | 0 | 0 | 1 | 0 | 1 | 0 |
-| last180d | 2026-06-08 | 0 | 0 | 3 | 0 | 2 | 1 |
-| 360d | 2025-12-10 | 0 | 1 | 6 | 2 | 4 | 2 |
-| last720d | 2024-12-15 | 0 | 1 | 21 | 11 | 25 | 3 |
+| 30d | 2026-11-06 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last60d | 2026-10-07 | 0 | 0 | 1 | 0 | 1 | 0 |
+| 90d | 2026-09-07 | 0 | 0 | 1 | 0 | 1 | 0 |
+| last180d | 2026-06-09 | 0 | 0 | 3 | 0 | 2 | 1 |
+| 360d | 2025-12-11 | 0 | 1 | 6 | 2 | 4 | 2 |
+| last720d | 2024-12-16 | 0 | 1 | 21 | 11 | 24 | 3 |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for face_recognition lives in the [x-cmd/install](https://githu
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T07:43:43Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T07:29:16Z._
