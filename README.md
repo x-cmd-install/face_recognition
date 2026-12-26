@@ -14,12 +14,12 @@ x install face_recognition
 
 ## Code insight
 
-Total: **3,200** lines of code across **52** files in the top 5 languages.
+Total: **3,323** lines of code across **52** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 1,896 | 581 | 653 | 31 |
-| ReStructuredText | 601 | 0 | 286 | 13 |
+| Python | 2,007 | 604 | 683 | 31 |
+| ReStructuredText | 611 | 0 | 290 | 13 |
 | Batch | 212 | 1 | 29 | 1 |
 | Makefile | 210 | 6 | 49 | 2 |
 | Dockerfile | 182 | 31 | 40 | 5 |
@@ -41,27 +41,27 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v1.2.2` (2018-04-02)
-- **Last commit**: 2026-12-23
+- **Latest**: `v1.4.2` (2026-12-25)
+- **Last commit**: 2026-12-25
 
 ## Popularity
 
-- **Stars**: 56,943 · **Forks**: 13,620 · **Open issues**: 1,380 · **Contributors**: 53
+- **Stars**: 56,934 · **Forks**: 13,620 · **Open issues**: 1,380 · **Contributors**: 64
 
 ## Totals (cumulative)
 
-- **Releases**: 2 · **Merged PRs**: 96 · **Open PRs**: 59 · **Closed issues**: 604 · **Open issues**: 776 · **Commits**: 246
+- **Releases**: 4 · **Merged PRs**: 96 · **Open PRs**: 0 · **Closed issues**: 1380 · **Open issues**: 0 · **Commits**: 269
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 1 | 2 | 0 | 0 | 4 |
-| last60d | 2026-10-26 | 0 | 1 | 3 | 0 | 0 | 4 |
-| 90d | 2026-09-26 | 0 | 1 | 3 | 0 | 1 | 4 |
-| last180d | 2026-06-28 | 0 | 1 | 4 | 0 | 2 | 4 |
-| 360d | 2025-12-30 | 0 | 2 | 7 | 2 | 4 | 6 |
-| last720d | 2025-01-04 | 0 | 2 | 22 | 10 | 23 | 8 |
+| 30d | 2026-11-26 | 2 | 1 | 0 | 0 | 0 | 11 |
+| last60d | 2026-10-27 | 2 | 1 | 0 | 0 | 0 | 11 |
+| 90d | 2026-09-27 | 2 | 1 | 0 | 1 | 0 | 12 |
+| last180d | 2026-06-29 | 2 | 1 | 0 | 2 | 0 | 13 |
+| 360d | 2025-12-31 | 2 | 2 | 0 | 6 | 0 | 17 |
+| last720d | 2025-01-05 | 2 | 2 | 0 | 33 | 0 | 31 |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for face_recognition lives in the [x-cmd/install](https://githu
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T05:58:03Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T05:51:07Z._
