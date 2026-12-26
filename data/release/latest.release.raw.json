@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/ageitgey/face_recognition/releases/10356227",
-  "assets_url": "https://api.github.com/repos/ageitgey/face_recognition/releases/10356227/assets",
-  "upload_url": "https://uploads.github.com/repos/ageitgey/face_recognition/releases/10356227/assets{?name,label}",
-  "html_url": "https://github.com/ageitgey/face_recognition/releases/tag/v1.2.2",
-  "id": 10356227,
+  "url": "https://api.github.com/repos/ageitgey/face_recognition/releases/497235780",
+  "assets_url": "https://api.github.com/repos/ageitgey/face_recognition/releases/497235780/assets",
+  "upload_url": "https://uploads.github.com/repos/ageitgey/face_recognition/releases/497235780/assets{?name,label}",
+  "html_url": "https://github.com/ageitgey/face_recognition/releases/tag/v1.4.2",
+  "id": 497235780,
   "author": {
     "login": "ageitgey",
     "id": 896692,
@@ -25,32 +25,20 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "MDc6UmVsZWFzZTEwMzU2MjI3",
-  "tag_name": "v1.2.2",
+  "node_id": "RE_kwDOBP9ecM4dozdE",
+  "tag_name": "v1.4.2",
   "target_commitish": "master",
-  "name": "v1.2.2",
+  "name": "1.4.2",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2018-04-02T17:17:19Z",
-  "updated_at": "2018-04-02T17:18:43Z",
-  "published_at": "2018-04-02T17:18:43Z",
+  "created_at": "2026-12-23T16:32:40Z",
+  "updated_at": "2026-12-25T11:04:32Z",
+  "published_at": "2026-12-25T11:04:32Z",
   "assets": [
 
   ],
-  "tarball_url": "https://api.github.com/repos/ageitgey/face_recognition/tarball/v1.2.2",
-  "zipball_url": "https://api.github.com/repos/ageitgey/face_recognition/zipball/v1.2.2",
-  "body": "* Added the face_detection CLI command\r\n* Removed dependencies on scipy to make installation easier\r\n* Cleaned up KNN example and fixed a bug with drawing fonts to label detected faces in the demo",
-  "reactions": {
-    "url": "https://api.github.com/repos/ageitgey/face_recognition/releases/10356227/reactions",
-    "total_count": 10,
-    "+1": 9,
-    "-1": 0,
-    "laugh": 0,
-    "hooray": 0,
-    "confused": 0,
-    "heart": 1,
-    "rocket": 0,
-    "eyes": 0
-  }
+  "tarball_url": "https://api.github.com/repos/ageitgey/face_recognition/tarball/v1.4.2",
+  "zipball_url": "https://api.github.com/repos/ageitgey/face_recognition/zipball/v1.4.2",
+  "body": "- Fixes an issue with installs failing on newer Python versions\r\n\r\n**Full Changelog**: https://github.com/ageitgey/face_recognition/compare/v1.4.1...v1.4.2"
 }
