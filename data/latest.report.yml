@@ -7,7 +7,7 @@ about:
   latestVersion: "v1.4.2"
   latestRelease: "v1.4.2"
   latestPrerelease: ""
-  collectedAt: 2027-01-01T06:49:42Z
+  collectedAt: 2027-01-02T06:08:41Z
 timeline:
   created: 2017-03-03
   lastCommit: 2026-12-25
@@ -17,11 +17,11 @@ timeline:
 popularity:
   star: 56942
   watcher: 1507
-  fork: 13619
+  fork: 13618
   release: 4
   contributor: 64
   pullRequest: 262
-  issue: 1380
+  issue: 1381
 language:
   Python: 46490
   Dockerfile: 6930
@@ -29,63 +29,63 @@ language:
 totalBytes: 55706
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 2
     mergedPR: 1
     openPR: 0
     closedIssue: 0
-    openIssue: 0
+    openIssue: 1
     commit: 11
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 2
     mergedPR: 1
     openPR: 0
     closedIssue: 0
-    openIssue: 0
+    openIssue: 1
     commit: 11
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 2
     mergedPR: 1
     openPR: 0
     closedIssue: 1
-    openIssue: 0
+    openIssue: 1
     commit: 12
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 2
     mergedPR: 1
     openPR: 0
     closedIssue: 1
-    openIssue: 0
+    openIssue: 1
     commit: 13
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 2
     mergedPR: 2
     openPR: 0
     closedIssue: 6
-    openIssue: 0
+    openIssue: 1
     commit: 17
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 2
     mergedPR: 2
     openPR: 0
     closedIssue: 33
-    openIssue: 0
+    openIssue: 1
     commit: 31
 total:
   release: 4
   mergedPR: 96
   openPR: 0
   closedIssue: 1380
-  openIssue: 0
+  openIssue: 1
   commit: 269
 ---
 path: /home/runner/.x-repo/github.com/ageitgey/face_recognition
-collectedAt: 2027-01-01T06:49:47Z
+collectedAt: 2027-01-02T06:08:44Z
 loc:
   Python:
     code: 2007
